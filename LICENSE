@@ -1,0 +1,14 @@
+Licence Ouverte / Open Licence, version 2.0 (Etalab)
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+
+The data in this repository is derived from the ANSES e-Phy open data
+(https://www.data.gouv.fr/datasets/575e9fac88ee38072a640390), published by ANSES under the
+Licence Ouverte / Open Licence 2.0. It has been cleaned and restructured by Phytodex
+(https://phytodex.eu) and is redistributed under the same licence.
+
+You may copy, modify, publish and reuse it, including commercially, provided you credit the
+source, for example: "Source: ANSES – e-Phy, cleaned by Phytodex (phytodex.eu)", and give the
+date of the export you used (see data/manifest.json).
+
+Phytodex is not affiliated with ANSES. Only the official ANSES authorisation decisions are
+legally binding.

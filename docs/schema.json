@@ -1,0 +1,1074 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cleaned e-Phy tables: one row of each table",
+  "description": "Source: ANSES, e-Phy catalogue open data (https://www.data.gouv.fr/datasets/575e9fac88ee38072a640390), Licence Ouverte / Etalab 2.0. Cleaned and restructured; not an official ANSES product. Only the official authorisation decisions are legally binding.",
+  "$defs": {
+    "products": {
+      "type": "object",
+      "title": "products",
+      "description": "Every product in the e-Phy catalogue: plant protection products, fertilisers and growing media, adjuvants, mixed products and tank mixes. One row per product (authorised or withdrawn).",
+      "x-key": [
+        "product_id"
+      ],
+      "properties": {
+        "product_id": {
+          "type": "string",
+          "description": "Stable ID: `fr:` followed by the authorisation number. Tank mixes that list two numbers join them with `+`, e.g. `fr:2190686+2161101`.",
+          "x-source-column": null
+        },
+        "authorisation_number": {
+          "type": "string",
+          "description": "Authorisation number (numéro d'AMM) as published, whitespace trimmed.",
+          "x-source-column": "numero AMM"
+        },
+        "product_type": {
+          "type": "string",
+          "description": "Kind of product.",
+          "x-source-column": "type produit",
+          "enum": [
+            "plant_protection_product",
+            "fertiliser_or_growing_medium",
+            "adjuvant",
+            "mixed_product",
+            "tank_mix"
+          ],
+          "x-source-values": {
+            "plant_protection_product": "PPP",
+            "fertiliser_or_growing_medium": "MFSC",
+            "adjuvant": "ADJUVANT",
+            "mixed_product": "PRODUIT-MIXTE",
+            "tank_mix": "MELANGE"
+          }
+        },
+        "trade_name": {
+          "type": "string",
+          "description": "Main trade name.",
+          "x-source-column": "nom produit"
+        },
+        "secondary_trade_names": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Other trade names sold under the same authorisation.",
+          "x-source-column": "seconds noms commerciaux",
+          "x-list-separator": " | "
+        },
+        "holder": {
+          "type": "string",
+          "description": "Authorisation holder (company).",
+          "x-source-column": "titulaire"
+        },
+        "commercial_type": {
+          "type": "string",
+          "description": "Commercial status: reference product, resale (re-labelled copy of another holder's product), second brand of the same holder, or generic.",
+          "x-source-column": "type commercial",
+          "enum": [
+            "reference_product",
+            "resale_product",
+            "second_brand",
+            "generic"
+          ],
+          "x-source-values": {
+            "reference_product": "Produit de référence",
+            "resale_product": "Produit de revente",
+            "second_brand": "Deuxième gamme",
+            "generic": "Générique"
+          }
+        },
+        "user_range": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Intended users: professional, or amateur (home garden). Often empty, mainly for withdrawn products.",
+          "x-source-column": "gamme usage",
+          "enum": [
+            "professional",
+            "amateur_garden",
+            null
+          ],
+          "x-source-values": {
+            "professional": "Professionnel",
+            "amateur_garden": "Amateur / emploi autorisé dans les jardins"
+          }
+        },
+        "authorised_mentions": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Authorised label claims, in French, e.g. `Liste biocontrôle`, `Utilisable en agriculture biologique`, `Emploi autorisé dans les jardins`.",
+          "x-source-column": "mentions autorisees",
+          "x-list-separator": " | "
+        },
+        "usage_restrictions": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Short names of legal restrictions, in French, e.g. `Restriction néonicotinoïdes`.",
+          "x-source-column": "restrictions usage",
+          "x-list-separator": " | "
+        },
+        "usage_restrictions_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Full French text of the legal restrictions.",
+          "x-source-column": "restrictions usage libelle",
+          "x-list-separator": " | "
+        },
+        "functions": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Functions, in French, e.g. `Herbicide`, `Fongicide`, `Insecticide`.",
+          "x-source-column": "fonctions",
+          "x-list-separator": " | "
+        },
+        "formulation": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Formulation type, in French, e.g. `Concentré émulsionnable`.",
+          "x-source-column": "formulations",
+          "x-list-separator": " | "
+        },
+        "fertiliser_class": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "For fertilisers, growing media and mixed products: class name, in French, e.g. `Matière fertilisante`, `Préparation bactérienne`. From the file `mfsc_et_mixte_composition`.",
+          "x-source-column": "Dénomination de classe"
+        },
+        "status": {
+          "type": "string",
+          "description": "Authorisation status.",
+          "x-source-column": "Etat d’autorisation",
+          "enum": [
+            "authorised",
+            "withdrawn"
+          ],
+          "x-source-values": {
+            "authorised": "AUTORISE",
+            "withdrawn": "RETIRE"
+          }
+        },
+        "authorised_on": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Date of first authorisation.",
+          "x-source-column": "Date de première autorisation",
+          "format": "date"
+        },
+        "withdrawn_on": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Date the authorisation was withdrawn. Uses may stay legal after this date until their own end-of-use date; see `uses.end_of_use_date`.",
+          "x-source-column": "Date de retrait du produit",
+          "format": "date"
+        },
+        "reference_authorisation_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "For resale, second-brand and generic products: authorisation number of the reference product. Tank mixes may list several. Empty when e-Phy gives `N/A`.",
+          "x-source-column": "Numéro AMM du produit de référence",
+          "x-list-separator": " | "
+        },
+        "reference_product_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "`product_id` of the reference product(s), built from `reference_authorisation_number`.",
+          "x-source-column": null,
+          "x-list-separator": " | "
+        },
+        "reference_trade_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Trade name of the reference product(s).",
+          "x-source-column": "Nom du produit de référence",
+          "x-list-separator": " | "
+        },
+        "source_date": {
+          "type": "string",
+          "description": "Date of the e-Phy export this row was read from (taken from the archive file name). See manifest.json for the archive URL and SHA-256 hash.",
+          "x-source-column": null,
+          "format": "date"
+        }
+      },
+      "required": [
+        "product_id",
+        "authorisation_number",
+        "product_type",
+        "trade_name",
+        "holder",
+        "commercial_type",
+        "status",
+        "source_date"
+      ],
+      "additionalProperties": false
+    },
+    "product_substances": {
+      "type": "object",
+      "title": "product_substances",
+      "description": "Active substances of each product, split out of the `Substances actives` column of the products file. Exact duplicate entries within one product are removed. One row per product × active substance.",
+      "x-key": [
+        "product_id",
+        "substance_name_fr",
+        "concentration",
+        "unit"
+      ],
+      "properties": {
+        "product_id": {
+          "type": "string",
+          "description": "Product this substance belongs to.",
+          "x-source-column": null
+        },
+        "substance_name_fr": {
+          "type": "string",
+          "description": "Substance name as written in French in the product entry (may name a salt or variant, e.g. `glyphosate sel d'isopropylamine`).",
+          "x-source-column": "Substances actives"
+        },
+        "substance_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Substance name in English, the name in brackets in the product entry. Matches `Nom substance active` in the substances file.",
+          "x-source-column": "Substances actives"
+        },
+        "cas_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "CAS registry number, looked up in the e-Phy active substances file by English name. Empty when e-Phy gives none or the name does not match.",
+          "x-source-column": "Numero CAS"
+        },
+        "substance_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "EU approval status of the substance, from the e-Phy substances file.",
+          "x-source-column": "Etat d’autorisation",
+          "enum": [
+            "approved",
+            "not_approved",
+            "other",
+            null
+          ],
+          "x-source-values": {
+            "approved": "INSCRITE",
+            "not_approved": "NON_INSCRITE",
+            "other": "AUTRE_CAS"
+          }
+        },
+        "concentration": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Amount of the substance in the product, in `unit`.",
+          "x-source-column": "Substances actives"
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Unit of `concentration` as published, e.g. `g/L`, `%`, `g/kg`, `10^10 UFC/kg`.",
+          "x-source-column": "Substances actives"
+        },
+        "source_date": {
+          "type": "string",
+          "description": "Date of the e-Phy export this row was read from (taken from the archive file name). See manifest.json for the archive URL and SHA-256 hash.",
+          "x-source-column": null,
+          "format": "date"
+        }
+      },
+      "required": [
+        "product_id",
+        "substance_name_fr",
+        "source_date"
+      ],
+      "additionalProperties": false
+    },
+    "uses": {
+      "type": "object",
+      "title": "uses",
+      "description": "Every use of every product, authorised or withdrawn. One product can have several rows for the same crop and target with different conditions (e.g. a different dose or harvest interval); each is a separate use. Withdrawn uses that disappear from e-Phy are kept until their end-of-use date has passed, marked `in_source = false`. One row per authorised use (product × crop × treatment × target × conditions).",
+      "x-key": [
+        "use_id"
+      ],
+      "properties": {
+        "use_id": {
+          "type": "string",
+          "description": "Stable ID: `fr-use:` + the first 16 hex characters of a SHA-256 hash of product_id, usage label, decision date and every condition field (BBCH stages, dose, unit, harvest interval, number of applications, interval, buffer zones, condition text). Status and end dates are not hashed, so a withdrawal keeps the same ID; a change of dose or conditions gives a new ID. Where two rows would still get the same ID (a handful of old withdrawn rows that differ only in end dates), the end dates are hashed too for those rows.",
+          "x-source-column": null
+        },
+        "product_id": {
+          "type": "string",
+          "description": "Product this use belongs to.",
+          "x-source-column": null
+        },
+        "usage_label": {
+          "type": "string",
+          "description": "e-Phy usage label as published: `crop*treatment*target`, or `crop*treatment` when there is no single target (e.g. weed control).",
+          "x-source-column": "identifiant usage"
+        },
+        "usage_code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "e-Phy 8-digit code of the usage label from the national usage catalogue, e.g. `00701017`. It identifies the usage (crop × treatment × target), not the product. e-Phy publishes it only in the file of authorised uses, so it is empty for usage labels no longer used by any authorised product.",
+          "x-source-column": "identifiant usage lib court"
+        },
+        "crop": {
+          "type": "string",
+          "description": "Crop or situation, in French (first part of the usage label).",
+          "x-source-column": "identifiant usage"
+        },
+        "treatment": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Treatment type, in French abbreviation (second part of the usage label), e.g. `Trt Part.Aer.` (aerial parts), `Désherbage` (weed control).",
+          "x-source-column": "identifiant usage"
+        },
+        "target_pest": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Target pest, disease or weed, in French (third part of the usage label). Empty when the label has no target.",
+          "x-source-column": "identifiant usage"
+        },
+        "status": {
+          "type": "string",
+          "description": "Status of this use.",
+          "x-source-column": "etat usage",
+          "enum": [
+            "authorised",
+            "provisionally_authorised",
+            "withdrawn"
+          ],
+          "x-source-values": {
+            "authorised": "Autorisé",
+            "provisionally_authorised": "Autorisé (Provisoire)",
+            "withdrawn": "Retrait"
+          }
+        },
+        "decision_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Date of the decision for this use.",
+          "x-source-column": "date decision",
+          "format": "date"
+        },
+        "max_dose": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Authorised dose per application (dose retenue), in `dose_unit`.",
+          "x-source-column": "dose retenue"
+        },
+        "dose_unit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Unit of `max_dose` as published, e.g. `L/ha`, `kg/ha`, `L/hL`, `mL/10 m²`.",
+          "x-source-column": "dose retenue unite"
+        },
+        "max_applications": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Maximum number of applications.",
+          "x-source-column": "nombre max d'application"
+        },
+        "min_interval_days": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Minimum interval between applications.",
+          "x-source-column": "intervalle minimum entre applications (jour)",
+          "x-unit": "days"
+        },
+        "pre_harvest_interval_days": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Pre-harvest interval: minimum days between the last application and harvest.",
+          "x-source-column": "delai avant recolte jour",
+          "x-unit": "days"
+        },
+        "pre_harvest_interval_bbch": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Pre-harvest interval expressed as the last allowed BBCH growth stage.",
+          "x-source-column": "delai avant recolte bbch"
+        },
+        "bbch_min": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Earliest crop growth stage (BBCH scale) for application.",
+          "x-source-column": "stade cultural min (BBCH)"
+        },
+        "bbch_max": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Latest crop growth stage (BBCH scale) for application. The source column name has a typo (`tade`).",
+          "x-source-column": "tade cultural max (BBCH)"
+        },
+        "buffer_zone_aquatic_m": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Untreated buffer zone next to water bodies (zone non traitée).",
+          "x-source-column": "ZNT aquatique (en m)",
+          "x-unit": "m"
+        },
+        "buffer_zone_arthropods_m": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Untreated buffer zone to protect non-target arthropods.",
+          "x-source-column": "ZNT arthropodes non cibles (en m)",
+          "x-unit": "m"
+        },
+        "buffer_zone_plants_m": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Untreated buffer zone to protect non-target plants.",
+          "x-source-column": "ZNT plantes non cibles (en m)",
+          "x-unit": "m"
+        },
+        "conditions_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Conditions of use for this use, free text in French.",
+          "x-source-column": "condition emploi"
+        },
+        "end_of_sale_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "For withdrawn uses: last date the product may be sold for this use.",
+          "x-source-column": "date fin distribution",
+          "format": "date"
+        },
+        "end_of_use_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "For withdrawn uses: last date the product may be used for this use.",
+          "x-source-column": "date fin utilisation",
+          "format": "date"
+        },
+        "in_source": {
+          "type": "boolean",
+          "description": "`true` if the row is in this week's e-Phy file. `false` for a withdrawn use that e-Phy has dropped but whose end-of-use date has not yet passed.",
+          "x-source-column": null
+        },
+        "usable": {
+          "type": "boolean",
+          "description": "`true` if the use is authorised, or withdrawn with an end-of-use date on or after the build date. Not legal advice; check the official decision.",
+          "x-source-column": null
+        },
+        "source_date": {
+          "type": "string",
+          "description": "Date of the e-Phy export this row was read from (taken from the archive file name). See manifest.json for the archive URL and SHA-256 hash.",
+          "x-source-column": null,
+          "format": "date"
+        }
+      },
+      "required": [
+        "use_id",
+        "product_id",
+        "usage_label",
+        "crop",
+        "status",
+        "in_source",
+        "usable",
+        "source_date"
+      ],
+      "additionalProperties": false
+    },
+    "parallel_permits": {
+      "type": "object",
+      "title": "parallel_permits",
+      "description": "Parallel trade permits (permis de commerce parallèle): products imported from another EU member state and sold in France as identical to a French reference product. One row per parallel trade permit.",
+      "x-key": [
+        "permit_number"
+      ],
+      "properties": {
+        "permit_number": {
+          "type": "string",
+          "description": "Permit number.",
+          "x-source-column": "N° Permis"
+        },
+        "permit_id": {
+          "type": "string",
+          "description": "Stable ID: `fr-pcp:` + permit number.",
+          "x-source-column": null
+        },
+        "trade_name": {
+          "type": "string",
+          "description": "Trade name in France.",
+          "x-source-column": "Nom du produit"
+        },
+        "holder": {
+          "type": "string",
+          "description": "Permit holder.",
+          "x-source-column": "Détenteur PCP"
+        },
+        "status": {
+          "type": "string",
+          "description": "Permit status.",
+          "x-source-column": "Etat d’autorisation",
+          "enum": [
+            "authorised",
+            "withdrawn"
+          ],
+          "x-source-values": {
+            "authorised": "AUTORISE",
+            "withdrawn": "RETIRE"
+          }
+        },
+        "reference_authorisation_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Authorisation number of the French reference product. Empty for a few permits.",
+          "x-source-column": "N° AMM de référence français"
+        },
+        "reference_product_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "`product_id` of the French reference product.",
+          "x-source-column": null
+        },
+        "reference_trade_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Trade name of the French reference product.",
+          "x-source-column": "Produit de référence français"
+        },
+        "reference_in_products": {
+          "type": "boolean",
+          "description": "`true` if the reference product is present in `products`.",
+          "x-source-column": null
+        },
+        "label_mentions": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Labelling statements, in French.",
+          "x-source-column": "Mentions d'étiquetage"
+        },
+        "source_date": {
+          "type": "string",
+          "description": "Date of the e-Phy export this row was read from (taken from the archive file name). See manifest.json for the archive URL and SHA-256 hash.",
+          "x-source-column": null,
+          "format": "date"
+        }
+      },
+      "required": [
+        "permit_number",
+        "permit_id",
+        "trade_name",
+        "holder",
+        "status",
+        "reference_in_products",
+        "source_date"
+      ],
+      "additionalProperties": false
+    },
+    "parallel_permit_origins": {
+      "type": "object",
+      "title": "parallel_permit_origins",
+      "description": "The foreign products a parallel trade permit covers. One permit can cover products from several member states. One row per parallel trade permit × imported product.",
+      "x-key": [
+        "permit_number",
+        "origin_member_state",
+        "imported_authorisation_number",
+        "imported_trade_name"
+      ],
+      "properties": {
+        "permit_number": {
+          "type": "string",
+          "description": "Permit number.",
+          "x-source-column": "N° Permis"
+        },
+        "origin_member_state": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Member state the product is imported from, in French, e.g. `Espagne`.",
+          "x-source-column": "Etat Membre d'origine"
+        },
+        "imported_trade_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Trade name in the member state of origin.",
+          "x-source-column": "Nom du produit importé"
+        },
+        "imported_authorisation_number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Authorisation number in the member state of origin, as published (free text).",
+          "x-source-column": "N° AMM du produit importé"
+        },
+        "source_date": {
+          "type": "string",
+          "description": "Date of the e-Phy export this row was read from (taken from the archive file name). See manifest.json for the archive URL and SHA-256 hash.",
+          "x-source-column": null,
+          "format": "date"
+        }
+      },
+      "required": [
+        "permit_number",
+        "source_date"
+      ],
+      "additionalProperties": false
+    },
+    "product_hazard_statements": {
+      "type": "object",
+      "title": "product_hazard_statements",
+      "description": "Hazard (H) and supplementary (EUH) statements on each product's label. One row per product × hazard statement.",
+      "x-key": [
+        "product_id",
+        "code",
+        "text"
+      ],
+      "properties": {
+        "product_id": {
+          "type": "string",
+          "description": "Product.",
+          "x-source-column": null
+        },
+        "code": {
+          "type": "string",
+          "description": "Statement code, e.g. `H302`, `EUH401`.",
+          "x-source-column": "Libellé court phrase de risque"
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Statement text, in French.",
+          "x-source-column": "Libellé long phrase de risque"
+        },
+        "source_date": {
+          "type": "string",
+          "description": "Date of the e-Phy export this row was read from (taken from the archive file name). See manifest.json for the archive URL and SHA-256 hash.",
+          "x-source-column": null,
+          "format": "date"
+        }
+      },
+      "required": [
+        "product_id",
+        "code",
+        "source_date"
+      ],
+      "additionalProperties": false
+    },
+    "product_conditions": {
+      "type": "object",
+      "title": "product_conditions",
+      "description": "Product-level conditions of use, such as operator protection and re-entry intervals. One row per product × condition of use.",
+      "x-key": [
+        "product_id",
+        "category",
+        "text"
+      ],
+      "properties": {
+        "product_id": {
+          "type": "string",
+          "description": "Product.",
+          "x-source-column": null
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Category, in French, e.g. `Protection de l'opérateur`, `Délai de rentrée`.",
+          "x-source-column": "catégorie de condition d’emploi"
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Condition text, in French.",
+          "x-source-column": "condition d’emploi libelle"
+        },
+        "source_date": {
+          "type": "string",
+          "description": "Date of the e-Phy export this row was read from (taken from the archive file name). See manifest.json for the archive URL and SHA-256 hash.",
+          "x-source-column": null,
+          "format": "date"
+        }
+      },
+      "required": [
+        "product_id",
+        "source_date"
+      ],
+      "additionalProperties": false
+    },
+    "fertiliser_uses": {
+      "type": "object",
+      "title": "fertiliser_uses",
+      "description": "Uses of fertilisers and growing media (MFSC) and mixed products, by crop group. These products have no per-pest uses; doses are given per application. Source rows that are identical once whitespace is cleaned up are kept once. One row per use of a fertiliser, growing medium or mixed product.",
+      "x-key": [
+        "use_id"
+      ],
+      "properties": {
+        "use_id": {
+          "type": "string",
+          "description": "Stable ID: `fr-fuse:` + the first 16 hex characters of a SHA-256 hash of every field except `status`, so a withdrawal keeps the same ID.",
+          "x-source-column": null
+        },
+        "product_id": {
+          "type": "string",
+          "description": "Product this use belongs to.",
+          "x-source-column": null
+        },
+        "crop_group": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Crop group, in French, e.g. `Grandes cultures`, `Cultures légumières`, `Autres`.",
+          "x-source-column": "type culture libelle"
+        },
+        "crop_note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Free-text note on crops and application method, in French.",
+          "x-source-column": "culture commentaire"
+        },
+        "status": {
+          "type": "string",
+          "description": "Status of this use.",
+          "x-source-column": "etat usage",
+          "enum": [
+            "authorised",
+            "provisionally_authorised",
+            "withdrawn"
+          ],
+          "x-source-values": {
+            "authorised": "Autorisé",
+            "provisionally_authorised": "Autorisé (Provisoire)",
+            "withdrawn": "Retrait"
+          }
+        },
+        "decision_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Date of the decision for this use.",
+          "x-source-column": "date decision",
+          "format": "date"
+        },
+        "min_dose": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Minimum dose per application, in `min_dose_unit`.",
+          "x-source-column": "dose min par apport"
+        },
+        "min_dose_unit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Unit of `min_dose` as published.",
+          "x-source-column": "dose min par apport unite"
+        },
+        "max_dose": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Maximum dose per application, in `max_dose_unit`.",
+          "x-source-column": "dose max par apport"
+        },
+        "max_dose_unit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Unit of `max_dose` as published.",
+          "x-source-column": "dose max par apport unite"
+        },
+        "bbch_min": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Earliest crop growth stage (BBCH).",
+          "x-source-column": "stade cultural min (BBCH)"
+        },
+        "bbch_max": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Latest crop growth stage (BBCH).",
+          "x-source-column": "stade cultural max (BBCH)"
+        },
+        "application_period_start": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Start of the application period, in French, e.g. `Au semis`, `Printemps`, `Mars`.",
+          "x-source-column": "saison application min"
+        },
+        "application_period_end": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "End of the application period, in French.",
+          "x-source-column": "saison application max"
+        },
+        "application_period_start_note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Free-text note on the application period, in French. Often the only period information given.",
+          "x-source-column": "saison application min commentaire"
+        },
+        "application_period_end_note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Free-text note on the end of the application period, in French.",
+          "x-source-column": "saison application max commentaire"
+        },
+        "source_date": {
+          "type": "string",
+          "description": "Date of the e-Phy export this row was read from (taken from the archive file name). See manifest.json for the archive URL and SHA-256 hash.",
+          "x-source-column": null,
+          "format": "date"
+        }
+      },
+      "required": [
+        "use_id",
+        "product_id",
+        "status",
+        "source_date"
+      ],
+      "additionalProperties": false
+    },
+    "fertiliser_components": {
+      "type": "object",
+      "title": "fertiliser_components",
+      "description": "Declared composition (guaranteed contents) and claimed components of fertilisers, growing media and mixed products, split out of the `Composition` and `Revendication` columns. Exact duplicate entries within one product are removed. One row per fertiliser product × declared component.",
+      "x-key": [
+        "product_id",
+        "kind",
+        "component",
+        "min_value",
+        "min_unit",
+        "max_value",
+        "max_unit"
+      ],
+      "properties": {
+        "product_id": {
+          "type": "string",
+          "description": "Product.",
+          "x-source-column": null
+        },
+        "kind": {
+          "type": "string",
+          "description": "`composition` (from `Composition`: guaranteed content) or `claim` (from `Revendication`: claimed component, often without values).",
+          "x-source-column": null
+        },
+        "component": {
+          "type": "string",
+          "description": "Component name as published, in French or Latin, e.g. `Matière sèche`, `Bacillus methylotrophicus souche B25`.",
+          "x-source-column": "Composition / Revendication"
+        },
+        "min_value": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Declared minimum, in `min_unit`.",
+          "x-source-column": "Composition / Revendication"
+        },
+        "min_unit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Unit of `min_value` as published, e.g. `%`, `% MB` (of raw mass), `UFC/g`.",
+          "x-source-column": "Composition / Revendication"
+        },
+        "max_value": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Declared maximum, in `max_unit`.",
+          "x-source-column": "Composition / Revendication"
+        },
+        "max_unit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Unit of `max_value` as published.",
+          "x-source-column": "Composition / Revendication"
+        },
+        "source_date": {
+          "type": "string",
+          "description": "Date of the e-Phy export this row was read from (taken from the archive file name). See manifest.json for the archive URL and SHA-256 hash.",
+          "x-source-column": null,
+          "format": "date"
+        }
+      },
+      "required": [
+        "product_id",
+        "kind",
+        "component",
+        "source_date"
+      ],
+      "additionalProperties": false
+    },
+    "changes": {
+      "type": "object",
+      "title": "changes",
+      "description": "Change log, cumulative across weeks. Compares each week's tables with the previous week's for `products`, `uses`, `fertiliser_uses` and `parallel_permits`. One row per weekly change to one field of one record.",
+      "x-key": [
+        "source_date",
+        "entity",
+        "id",
+        "change_type",
+        "field"
+      ],
+      "properties": {
+        "source_date": {
+          "type": "string",
+          "description": "e-Phy export date of the week the change appeared.",
+          "x-source-column": null,
+          "format": "date"
+        },
+        "previous_source_date": {
+          "type": "string",
+          "description": "e-Phy export date it was compared with.",
+          "x-source-column": null,
+          "format": "date"
+        },
+        "entity": {
+          "type": "string",
+          "description": "Table name: `products`, `uses`, `fertiliser_uses` or `parallel_permits`.",
+          "x-source-column": null
+        },
+        "id": {
+          "type": "string",
+          "description": "Key of the changed row in that table.",
+          "x-source-column": null
+        },
+        "change_type": {
+          "type": "string",
+          "description": "`added` (new row), `removed` (row no longer published) or `amended` (one field changed; one change row per field).",
+          "x-source-column": null
+        },
+        "field": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Changed field, for `amended` rows.",
+          "x-source-column": null
+        },
+        "old_value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Previous value, for `amended` rows.",
+          "x-source-column": null
+        },
+        "new_value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "New value, for `amended` rows.",
+          "x-source-column": null
+        }
+      },
+      "required": [
+        "source_date",
+        "previous_source_date",
+        "entity",
+        "id",
+        "change_type"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

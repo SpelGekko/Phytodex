@@ -1,0 +1,54 @@
+{
+  "source_dataset": "https://www.data.gouv.fr/datasets/575e9fac88ee38072a640390",
+  "source_date": "2026-12-09",
+  "previous_source_date": null,
+  "build_date": "2026-12-13",
+  "built_at": "2026-12-13T15:07:13+00:00",
+  "pipeline_version": "0.1.0",
+  "archives": [
+    {
+      "kind": "utf8",
+      "file_name": "decisionamm-intrant-format-csv-20261209-utf8.zip",
+      "url": "https://static.data.gouv.fr/resources/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/cb51408e-2b97-43a4-94e2-c0de5c3bf5b2/20261209-041731/decisionamm-intrant-format-csv-20261209-utf8.zip",
+      "sha256": "5739639ecfcb1797359f33c6379f318f247c62b3b02a9b4bd345120d2b370b9c",
+      "size_bytes": 4003084,
+      "source_date": "2026-12-09",
+      "downloaded_at": "2026-12-13T14:53:19+00:00"
+    },
+    {
+      "kind": "windows-1252",
+      "file_name": "decisionamm-intrant-format-csv-20261209-windows-1252.zip",
+      "url": "https://static.data.gouv.fr/resources/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/98f7cac6-6b29-4859-8739-51b825196959/20261209-041723/decisionamm-intrant-format-csv-20261209-windows-1252.zip",
+      "sha256": "fd9def2bd64835c95f8763990865f85fcee938d97cfddea8abd7d6c3cee86ec9",
+      "size_bytes": 3953747,
+      "source_date": "2026-12-09",
+      "downloaded_at": "2026-12-13T14:53:19+00:00"
+    }
+  ],
+  "row_counts": {
+    "products": 15198,
+    "product_substances": 22245,
+    "uses": 81925,
+    "parallel_permits": 2079,
+    "parallel_permit_origins": 2769,
+    "product_hazard_statements": 9543,
+    "product_conditions": 30069,
+    "fertiliser_uses": 6066,
+    "fertiliser_components": 5740,
+    "changes": 0
+  },
+  "validation": [
+    "products rows: 15198 (source 15198)",
+    "uses rows from this week's file: 81925 (source 81925)",
+    "product_substances rows: 22245 (source 22245)",
+    "parallel_permits rows: 2079 (source 2079)",
+    "parallel_permit_origins rows: 2769 (source 2769)",
+    "product_hazard_statements rows: 9543 (source 9543)",
+    "product_conditions rows: 30069 (source 30069)",
+    "fertiliser_uses rows: 6066 (source 6066)",
+    "fertiliser_components rows: 5740 (source 5740)",
+    "Windows-1252 archive: same record counts in every file"
+  ],
+  "warnings": [],
+  "licence": "Source: ANSES, e-Phy catalogue open data (https://www.data.gouv.fr/datasets/575e9fac88ee38072a640390), Licence Ouverte / Etalab 2.0. Cleaned and restructured; not an official ANSES product. Only the official authorisation decisions are legally binding."
+}

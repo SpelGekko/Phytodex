@@ -2,6 +2,17 @@
 
 One entry per weekly e-Phy export, newest first. Field-level changes are in `data/changes.csv`.
 
+## e-Phy export of 2026-12-23
+
+Compared with the export of 2026-12-15.
+
+- `products`: 5 added, 0 removed, 13 amended
+- `uses`: 51 added, 34 removed, 0 amended
+- `parallel_permits`: 0 added, 0 removed, 1 amended
+- `fertiliser_uses`: 2 added, 2 removed, 0 amended
+
+Rows: `products` 15207, `product_substances` 22256, `uses` 81954, `parallel_permits` 2079, `parallel_permit_origins` 2769, `product_hazard_statements` 9579, `product_conditions` 30181, `fertiliser_uses` 6070, `fertiliser_components` 5740
+
 ## e-Phy export of 2026-12-15
 
 Compared with the export of 2026-12-09.

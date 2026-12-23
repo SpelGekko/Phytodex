@@ -1,50 +1,50 @@
 {
   "source_dataset": "https://www.data.gouv.fr/datasets/575e9fac88ee38072a640390",
-  "source_date": "2026-12-15",
-  "previous_source_date": "2026-12-09",
-  "build_date": "2026-12-16",
-  "built_at": "2026-12-16T07:00:22+00:00",
+  "source_date": "2026-12-23",
+  "previous_source_date": "2026-12-15",
+  "build_date": "2026-12-23",
+  "built_at": "2026-12-23T07:00:22+00:00",
   "pipeline_version": "0.1.0",
   "archives": [
     {
       "kind": "utf8",
-      "file_name": "decisionamm-intrant-format-csv-20261215-utf8.zip",
-      "url": "https://static.data.gouv.fr/resources/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/cb51408e-2b97-43a4-94e2-c0de5c3bf5b2/20261215-201554/decisionamm-intrant-format-csv-20261215-utf8.zip",
-      "sha256": "7cb309557f7f4d91f8ac23139706aced5db149ef9d984615dccf9f0c1a9e8def",
-      "size_bytes": 4007202,
-      "source_date": "2026-12-15",
-      "downloaded_at": "2026-12-16T07:00:05+00:00"
+      "file_name": "decisionamm-intrant-format-csv-20261223-utf8.zip",
+      "url": "https://static.data.gouv.fr/resources/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/cb51408e-2b97-43a4-94e2-c0de5c3bf5b2/20261223-032404/decisionamm-intrant-format-csv-20261223-utf8.zip",
+      "sha256": "81db58de30026e76224fbd3671513125e572213e798a5c35940a3f88eb2c7e84",
+      "size_bytes": 4010177,
+      "source_date": "2026-12-23",
+      "downloaded_at": "2026-12-23T07:00:05+00:00"
     },
     {
       "kind": "windows-1252",
-      "file_name": "decisionamm-intrant-format-csv-20261215-windows-1252.zip",
-      "url": "https://static.data.gouv.fr/resources/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/98f7cac6-6b29-4859-8739-51b825196959/20261215-201552/decisionamm-intrant-format-csv-20261215-windows-1252.zip",
-      "sha256": "eeee3f897a24c350b721e0f2862a6976ba4924caeb545452546c6f234f2af51f",
-      "size_bytes": 3957610,
-      "source_date": "2026-12-15",
-      "downloaded_at": "2026-12-16T07:00:05+00:00"
+      "file_name": "decisionamm-intrant-format-csv-20261223-windows-1252.zip",
+      "url": "https://static.data.gouv.fr/resources/donnees-ouvertes-du-catalogue-e-phy-des-produits-phytopharmaceutiques-matieres-fertilisantes-et-supports-de-culture-adjuvants-produits-mixtes-et-melanges/98f7cac6-6b29-4859-8739-51b825196959/20261223-032402/decisionamm-intrant-format-csv-20261223-windows-1252.zip",
+      "sha256": "25130838478c96747e42ed728a3827ea307132165a9b2e21e2a82a7d1ad998f6",
+      "size_bytes": 3960634,
+      "source_date": "2026-12-23",
+      "downloaded_at": "2026-12-23T07:00:05+00:00"
     }
   ],
   "row_counts": {
-    "products": 15202,
-    "product_substances": 22249,
-    "uses": 81937,
+    "products": 15207,
+    "product_substances": 22256,
+    "uses": 81954,
     "parallel_permits": 2079,
     "parallel_permit_origins": 2769,
-    "product_hazard_statements": 9552,
-    "product_conditions": 30110,
+    "product_hazard_statements": 9579,
+    "product_conditions": 30181,
     "fertiliser_uses": 6070,
     "fertiliser_components": 5740,
-    "changes": 212
+    "changes": 324
   },
   "validation": [
-    "products rows: 15202 (source 15202)",
-    "uses rows from this week's file: 81937 (source 81937)",
-    "product_substances rows: 22249 (source 22249)",
+    "products rows: 15207 (source 15207)",
+    "uses rows from this week's file: 81954 (source 81954)",
+    "product_substances rows: 22256 (source 22256)",
     "parallel_permits rows: 2079 (source 2079)",
     "parallel_permit_origins rows: 2769 (source 2769)",
-    "product_hazard_statements rows: 9552 (source 9552)",
-    "product_conditions rows: 30110 (source 30110)",
+    "product_hazard_statements rows: 9579 (source 9579)",
+    "product_conditions rows: 30181 (source 30181)",
     "fertiliser_uses rows: 6070 (source 6070)",
     "fertiliser_components rows: 5740 (source 5740)",
     "Windows-1252 archive: same record counts in every file"

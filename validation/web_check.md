@@ -1,30 +1,30 @@
-# Web check, e-Phy export of 2026-12-15
+# Web check, e-Phy export of 2026-12-23
 
-Checked on 2026-12-16 against https://ephy.anses.fr. The sample is the same as in `hand_check.md`. For each product the check compares the authorisation number, status, first authorisation date, holder and substance concentrations. For every authorised use it compares the label, dose and unit, number of applications, BBCH stages, harvest interval, the three buffer zones, the interval between applications and the usage code.
+Checked on 2026-12-23 against https://ephy.anses.fr. The sample is the same as in `hand_check.md`. For each product the check compares the authorisation number, status, first authorisation date, holder and substance concentrations. For every authorised use it compares the label, dose and unit, number of applications, BBCH stages, harvest interval, the three buffer zones, the interval between applications and the usage code.
 
-**18 of 20 products match exactly.** 257 uses and 2935 values compared.
+**18 of 20 products match exactly.** 166 uses and 1937 values compared.
 
 Note: the website shows the product as it is today; the export can be up to a week older, so a recent decision can show up as a difference.
 
 | # | Product | Uses | Result |
 |---|---|---|---|
-| 1 | [PROPULSE](https://ephy.anses.fr/ppp/propulse) `fr:2130202` | 12 | ok |
-| 2 | [SCANNER](https://ephy.anses.fr/ppp/scanner) `fr:9500595` | 2 | ok |
-| 3 | [EPICALTRIN](https://ephy.anses.fr/ppp/epicaltrin) `fr:2190598` | 3 | ok |
-| 4 | [OROCIDE](https://ephy.anses.fr/ppp/orocide) `fr:2180631` | 99 | ok |
-| 5 | [GENOXONE ZX E](https://ephy.anses.fr/ppp/genoxone-zx-e) `fr:2060131` | 7 | ok |
-| 6 | [GOLTIX 90 ULTRADISPERSIBLE](https://ephy.anses.fr/ppp/goltix-90-ultradispersible) `fr:9800098` | 2 | use Betterave potagère*Désherbage (dose None None) is on the page but not in our data<br>use Epinard*Désherbage (dose None None) is on the page but not in our data |
-| 7 | [AUSTRAL PLUS NET](https://ephy.anses.fr/ppp/austral-plus-net) `fr:2140078` | 7 | ok |
-| 8 | [PANAS](https://ephy.anses.fr/ppp/panas) `fr:2260115` | 2 | ok |
-| 9 | [MILUM](https://ephy.anses.fr/ppp/milum) `fr:2260233` | 7 | ok |
-| 10 | [NOVAGIB](https://ephy.anses.fr/ppp/novagib) `fr:9700355` | 1 | ok |
-| 11 | [ULTIMUS](https://ephy.anses.fr/ppp/ultimus) `fr:2210940` | 2 | ok |
-| 12 | [ORIGAMI](https://ephy.anses.fr/ppp/origami) `fr:2220671` | 1 | ok |
-| 13 | [MENHIR API](https://ephy.anses.fr/ppp/menhir-api) `fr:2250432` | 1 | ok |
-| 14 | [MONALIZA 250 SC](https://ephy.anses.fr/ppp/monaliza-250-sc) `fr:2220129` | 11 | ok |
-| 15 | [TRITON SG](https://ephy.anses.fr/ppp/triton-sg) `fr:2110063` | 16 | use Forêt*Dégagement (dose 0.174 KG/HA) is on the page but not in our data<br>use Forêt*Désherbage*Avt Plantation (dose 0.174 KG/HA) is on the page but not in our data |
-| 16 | [OPEN K](https://ephy.anses.fr/ppp/open-k) `fr:2190015` | 26 | ok |
-| 17 | [PRIAM TOP](https://ephy.anses.fr/ppp/priam-top) `fr:2150253` | 5 | ok |
-| 18 | [PREV-GARD](https://ephy.anses.fr/ppp/prev-gard) `fr:2210019` | 6 | ok |
-| 19 | [IMPERIS](https://ephy.anses.fr/ppp/imperis) `fr:2230736` | 12 | ok |
-| 20 | [NEEMAZAL-T/S](https://ephy.anses.fr/ppp/neemazal-t-s) `fr:2140090` | 35 | ok |
+| 1 | [FLUAZINOVA](https://ephy.anses.fr/ppp/fluazinova) `fr:2171143` | 1 | ok |
+| 2 | [INFINITO](https://ephy.anses.fr/ppp/infinito) `fr:2090136` | 9 | ok |
+| 3 | [ALLIE STAR SX](https://ephy.anses.fr/ppp/allie-star-sx) `fr:2090057` | 11 | ok |
+| 4 | [CLAYTON FLORIN](https://ephy.anses.fr/ppp/clayton-florin) `fr:2220181` | 17 | ok |
+| 5 | [CENOGRAF](https://ephy.anses.fr/ppp/cenograf) `fr:2220674` | 1 | ok |
+| 6 | [FINALSAN](https://ephy.anses.fr/ppp/finalsan) `fr:2110056` | 8 | ok |
+| 7 | [AG902](https://ephy.anses.fr/ppp/ag902) `fr:2250490` | 1 | ok |
+| 8 | [CODIX](https://ephy.anses.fr/ppp/codix) `fr:2130140` | 10 | ok |
+| 9 | [RIBOZA](https://ephy.anses.fr/ppp/riboza) `fr:2260109` | 2 | ok |
+| 10 | [MATIZ](https://ephy.anses.fr/ppp/matiz) `fr:2110166` | 3 | ok |
+| 11 | [FIRUZA](https://ephy.anses.fr/ppp/firuza) `fr:2250027` | 6 | ok |
+| 12 | [KEYNOTE](https://ephy.anses.fr/ppp/keynote) `fr:2160931` | 27 | ok |
+| 13 | [SPYRALE](https://ephy.anses.fr/ppp/spyrale) `fr:9300487` | 3 | ok |
+| 14 | [VEXTADIM 240 EC](https://ephy.anses.fr/ppp/vextadim-240-ec) `fr:2200215` | 22 | ok |
+| 15 | [TROPOTONE](https://ephy.anses.fr/ppp/tropotone) `fr:5500179` | 3 | use Avoine*Désherbage (dose None None) is on the page but not in our data<br>use Blé*Désherbage (dose None None) is on the page but not in our data<br>use Légumineuses fourragères*Désherbage (dose None None) is on the page but not in our data<br>use Orge*Désherbage (dose None None) is on the page but not in our data<br>use Seigle*Désherbage (dose None None) is on the page but not in our data |
+| 16 | [ELEDURA](https://ephy.anses.fr/ppp/eledura) `fr:2250015` | 3 | ok |
+| 17 | [RAK 5+6](https://ephy.anses.fr/ppp/rak-5-6) `fr:2171126` | 1 | ok |
+| 18 | [NEMATHORIN 10 G](https://ephy.anses.fr/ppp/nemathorin-10-g) `fr:9600199` | 4 | ok |
+| 19 | [DEFI](https://ephy.anses.fr/ppp/defi) `fr:8700462` | 21 | ok |
+| 20 | [TELDOR](https://ephy.anses.fr/ppp/teldor) `fr:9800244` | 13 | use Porte graine*Trt Part.Aer.*Maladies diverses (dose None None) is on the page but not in our data |

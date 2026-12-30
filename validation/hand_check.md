@@ -1,4 +1,4 @@
-# Hand check, e-Phy export of 2026-12-23
+# Hand check, e-Phy export of 2026-12-30
 
 Search each product on https://ephy.anses.fr by authorisation number and compare the fields below. Mark the last column `ok` or describe the difference. The sample is drawn at random from authorised plant protection products, seeded by the export date.
 
@@ -6,23 +6,23 @@ For one use per product, also compare the dose, harvest interval and buffer zone
 
 | # | AMM | Trade name | Holder | Substances | Authorised uses | Sample use: dose · PHI · ZNT water | Result |
 |---|---|---|---|---|---|---|---|
-| 1 | 2171143 | FLUAZINOVA | FINCHIMICA S.P.A | fluaziname 500 g/L | 1 | Pomme de terre*Trt Part.Aer.*Mildiou(s): 0.4 L/ha · 7 d · 5 m |  |
-| 2 | 2090136 | INFINITO | BAYER SAS | propamocarbe HCl 625 g/L<br>fluopicolide 62.5 g/L | 9 | Choux pommés*Trt Part.Aer.*Mildiou(s): 1.6 L/ha · 14 d · 5 m |  |
-| 3 | 2090057 | ALLIE STAR SX | FMC FRANCE | tribénuron-méthyle 222 g/kg<br>metsulfuron-méthyle 111 g/kg | 11 | Avoine*Désherbage: 0.045 kg/ha · – · 5 m |  |
-| 4 | 2220181 | CLAYTON FLORIN | CLAYTON PLANT PROTECTION LTD | fluroxypyr-méptyl 288 g/L | 17 | Avoine*Désherbage: 1 L/ha · – · 5 m |  |
-| 5 | 2220674 | CENOGRAF | COMPTOIR COMMERCIAL DES LUBRIFIANTS | phosphonates de potassium 755 g/L | 1 | Pomme de terre*Trt Part.Aer.*Mildiou(s): 4 L/ha · 7 d · 5 m |  |
-| 6 | 2110056 | FINALSAN | W. Neudorff GmbH KG | acide pélargonique 186.7 g/L | 8 | Arbres et arbustes*Désherbage*Pépi. Pl. terre: 166 L/ha · – · 5 m |  |
-| 7 | 2250490 | AG902 | AGROLOR | Trichoderma atroviride AGR2 | 1 | Crucifères oléagineuses*Trt Part.Aer.*Sclérotiniose: 0.1 kg/ha · 3 d · 5 m |  |
-| 8 | 2130140 | CODIX | ADAMA FRANCE SAS | pendiméthaline 400 g/L<br>diflufénican 40 g/L | 10 | Blé*Désherbage: 2.5 L/ha · – · 50 m |  |
-| 9 | 2260109 | RIBOZA | GLOBACHEM NV | propoxycarbazone sodium 700 g/kg | 2 | Blé*Désherbage: 60 g/ha · – · 20 m |  |
-| 10 | 2110166 | MATIZ | Albaugh TKI d.o.o | tébuconazole 250 g/L | 3 | Vigne*Trt Part.Aer.*Black rot: 0.3 L/ha · 14 d · 5 m |  |
-| 11 | 2250027 | FIRUZA | GLOBACHEM NV | phosphonates de potassium 735 g/L<br>prothioconazole 50 g/L | 6 | Blé*Trt Part.Aer.*Fusariose à microdochium: 2 L/ha · 35 d · 5 m |  |
-| 12 | 2160931 | KEYNOTE | BAYER SAS | bixafène 65 g/L<br>prothioconazole 130 g/L<br>fluopyram 65 g/L | 27 | Avoine*Trt Part. Aer.*Fusariose à microdochium: 1.2 L/ha · – · 5 m |  |
-| 13 | 9300487 | SPYRALE | ADAMA FRANCE SAS | difénoconazole 100 g/L<br>fenpropidine 375 g/L | 3 | Betterave industrielle et fourragère*Trt Part.Aer.*Maladies du feuillage: 1 L/ha · 28 d · 50 m |  |
-| 14 | 2200215 | VEXTADIM 240 EC | VextaChem S.R.L. | cléthodime 240 g/L | 22 | Arachide*Désherbage: 0.5 L/ha · 60 d · 5 m |  |
-| 15 | 5500179 | TROPOTONE | NUFARM SAS | MCPB 400 g/L | 3 | Graines protéagineuses*Désherbage: 4 L/ha · 60 d · 5 m |  |
-| 16 | 2250015 | ELEDURA | GLOBACHEM NV | halauxifène-méthyl 1.33 g/L<br>diflufénican 14 g/L<br>prosulfocarbe 667 g/L<br>cloquintocet-mexyl 1.33 g/L | 3 | Blé*Désherbage: 3 L/ha · – · 20 m |  |
-| 17 | 2171126 | RAK 5+6 | BASF FRANCE SAS | (E/Z)-8-dodécen-1-yl acétate 96.2 g/kg<br>n-hexadécylacétate 35.6 g/kg<br>(E)-5-décen-1-yl acétate + (E)-5-décen-1-ol 51 g/kg | 1 | Pêcher - Abricotier*Trt Part.Aer.*Chenilles foreuses des fruits: 500 diffuseurs/ha · – · – |  |
-| 18 | 9600199 | NEMATHORIN 10 G | ISK BIOSCIENCES EUROPE N.V | Fosthiazate 100 g/kg | 4 | Bananier*Trt Sol*Nématodes: 20 g/plant · 3 d · – |  |
-| 19 | 8700462 | DEFI | SYNGENTA FRANCE S.A. | prosulfocarbe 800 g/L | 21 | Arbres et arbustes*Désherbage*Plantat. Pl. terre: 3 L/ha · – · 20 m |  |
-| 20 | 9800244 | TELDOR | BAYER SAS | fenhexamide 500 g/kg | 13 | Arbres et arbustes*Trt Part.Aer.*Pourriture grise: 1.5 kg/ha · – · 20 m |  |
+| 1 | 2210423 | DESERVE | SHARDA CROPCHEM ESPAÑA S.L. | deltaméthrine 25 g/L<br>pipéronyl butoxide 225 g/L | 2 | Céréales*Trt Prod. Réc.*Ravageurs des denrées stockées: 0.02 L/t · – · – |  |
+| 2 | 2268880 | BOLT NEO | BARCLAY CHEMICALS R&D LTD | prothioconazole 160 g/L<br>spiroxamine 300 g/L | 26 | Avoine*Trt Part. Aer.*Fusariose à microdochium: 1.25 L/ha · 42 d · 5 m |  |
+| 3 | 2171141 | BOGOTA PLUS | ADAMA FRANCE SAS | éthéphon 150 g/L<br>chlorméquat 300 g/L | 5 | Blé*Trt Part.Aer.*Régul. Croiss. Org. Aériens: 2 L/ha · – · 5 m |  |
+| 4 | 2120177 | PRESTOP | DANSTAR FERMENT AG | Clonostachys rosea souche J1446 1e+08 UFC/g | 16 | Cucurbitacées à peau comestible*Trt Part.Aer.*Maladies des taches brunes: 1 g/m² · 1 d · 5 m |  |
+| 5 | 2160963 | YARIS | BASF AGRICULTURAL SOLUTIONS FRANCE SAS | fluxapyroxade 300 g/L | 1 | Vigne*Trt Part.Aer.*Oïdium(s): 0.15 L/ha · 35 d · 5 m |  |
+| 6 | 2190089 | SUCCESS VD | CORTEVA AGRISCIENCE FRANCE S.A.S. | spinosad 24 g/L | 10 | Cultures florales et plantes vertes*Trt Part.Aer.*Chenilles phytophages: 4 L/ha · – · 20 m |  |
+| 7 | 2100241 | ISOMATE-OFM | SUMI AGRO FRANCE | (Z)-8-dodecen-1-yl acétate 210 mg/diffuseur<br>(E)-8-dodecen-1-yl acétate 13 mg/diffuseur<br>(Z)-8-dodecen-1-ol 2 mg/diffuseur | 3 | Fruits à pépins*Trt Part.Aer.*Chenilles foreuses des fruits: 500 diffuseurs/ha · – · – |  |
+| 8 | 2190673 | NOLI | KOPPERT BV | Metschnikowia fructicola 1e+13 UFC/kg | 7 | Cassissier*Trt Part.Aer.*Pourriture grise: 2 kg/ha · 1 d · 5 m |  |
+| 9 | 2210520 | DIGATOR | CAC Chemical GmbH | quizalofop-P-éthyl 108 g/L | 1 | Betterave industrielle et fourragère*Désherbage: 1 L/ha · – · 5 m |  |
+| 10 | 2150051 | VARIANO XPRO | BAYER SAS | prothioconazole 100 g/L<br>bixafène 40 g/L<br>fluoxastrobine 50 g/L | 24 | Avoine*Trt Part. Aer.*Fusariose à microdochium: 1.75 L/ha · – · 5 m |  |
+| 11 | 2211018 | PROFI MESO 100 SC | DHA | mésotrione 100 g/L | 2 | Maïs doux*Désherbage: 0.75 L/ha · 42 d · 5 m |  |
+| 12 | 2130152 | LUNA SENSATION | BAYER SAS | fluopyram 250 g/L<br>trifloxystrobine 250 g/L | 43 | Carotte*Trt Part.Aer.*Maladies des taches brunes: 0.5 L/ha · 14 d · 5 m |  |
+| 13 | 2230486 | NIXON | SHARDA CROPCHEM ESPAÑA S.L. | acide 1-naphtylacétique 10 g/kg | 2 | Fruits à pépins*Trt Part.Aer.*Act. Chute Fruits: 0.15 kg/hL · 7 d · 5 m |  |
+| 14 | 2220002 | MISTER L E | CBC BIOGARD SAS | (Z)-9-dodécen-1-yl acétate 61 g/kg<br>(E,Z)-7,9-dodécadien-1-yl acétate 61 g/kg | 1 | Vigne*Trt Part.Aer.*Tordeuses de la grappe: 4 diffuseurs actifs/ha · – · – |  |
+| 15 | 2210059 | KEYNYL | INDUSTRIAL QUIMICA KEY SA | fluroxypyr-méptyl 288 g/L | 9 | Agrumes*Désherbage*Cult. Installées: 1.5 L/ha · 15 d · 5 m |  |
+| 16 | 2140190 | RAIDMOUSS | SBM DEVELOPPEMENT | sulfate de fer heptahydrate 380 g/L | 2 | Gazons de graminées*Trt Part.Aer.*Mousses: 100 L/ha · – · 5 m |  |
+| 17 | 2260294 | MAGNUM PRO | BASF AGRICULTURAL SOLUTIONS FRANCE SAS | propamocarbe 451 g/L<br>amétoctradine 120 g/L | 2 | Oignon*Trt Part.Aer.*Mildiou(s): 2 L/ha · 7 d · 5 m |  |
+| 18 | 2100214 | PERTUS | FMC FRANCE | clomazone 360 g/L | 8 | Crucifères oléagineuses*Désherbage: 0.33 L/ha · – · 5 m |  |
+| 19 | 2100185 | NIMBUS CS | BASF FRANCE SAS | métazachlore 250 g/L<br>clomazone 33.3 g/L | 1 | Crucifères oléagineuses*Désherbage: 3 L/ha · – · 5 m |  |
+| 20 | 2120071 | SCIMITAR PRO | SYNGENTA FRANCE S.A. | lambda-cyhalothrine 0.75 g/L | 13 | Arbres et arbustes*Trt Part.Aer.*Chenilles phytophages: 15 L/ha · – · 50 m |  |

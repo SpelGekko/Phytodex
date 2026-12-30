@@ -1,30 +1,30 @@
-# Web check, e-Phy export of 2026-12-23
+# Web check, e-Phy export of 2026-12-30
 
-Checked on 2026-12-23 against https://ephy.anses.fr. The sample is the same as in `hand_check.md`. For each product the check compares the authorisation number, status, first authorisation date, holder and substance concentrations. For every authorised use it compares the label, dose and unit, number of applications, BBCH stages, harvest interval, the three buffer zones, the interval between applications and the usage code.
+Checked on 2026-12-30 against https://ephy.anses.fr. The sample is the same as in `hand_check.md`. For each product the check compares the authorisation number, status, first authorisation date, holder and substance concentrations. For every authorised use it compares the label, dose and unit, number of applications, BBCH stages, harvest interval, the three buffer zones, the interval between applications and the usage code.
 
-**18 of 20 products match exactly.** 166 uses and 1937 values compared.
+**18 of 20 products match exactly.** 178 uses and 2069 values compared.
 
 Note: the website shows the product as it is today; the export can be up to a week older, so a recent decision can show up as a difference.
 
 | # | Product | Uses | Result |
 |---|---|---|---|
-| 1 | [FLUAZINOVA](https://ephy.anses.fr/ppp/fluazinova) `fr:2171143` | 1 | ok |
-| 2 | [INFINITO](https://ephy.anses.fr/ppp/infinito) `fr:2090136` | 9 | ok |
-| 3 | [ALLIE STAR SX](https://ephy.anses.fr/ppp/allie-star-sx) `fr:2090057` | 11 | ok |
-| 4 | [CLAYTON FLORIN](https://ephy.anses.fr/ppp/clayton-florin) `fr:2220181` | 17 | ok |
-| 5 | [CENOGRAF](https://ephy.anses.fr/ppp/cenograf) `fr:2220674` | 1 | ok |
-| 6 | [FINALSAN](https://ephy.anses.fr/ppp/finalsan) `fr:2110056` | 8 | ok |
-| 7 | [AG902](https://ephy.anses.fr/ppp/ag902) `fr:2250490` | 1 | ok |
-| 8 | [CODIX](https://ephy.anses.fr/ppp/codix) `fr:2130140` | 10 | ok |
-| 9 | [RIBOZA](https://ephy.anses.fr/ppp/riboza) `fr:2260109` | 2 | ok |
-| 10 | [MATIZ](https://ephy.anses.fr/ppp/matiz) `fr:2110166` | 3 | ok |
-| 11 | [FIRUZA](https://ephy.anses.fr/ppp/firuza) `fr:2250027` | 6 | ok |
-| 12 | [KEYNOTE](https://ephy.anses.fr/ppp/keynote) `fr:2160931` | 27 | ok |
-| 13 | [SPYRALE](https://ephy.anses.fr/ppp/spyrale) `fr:9300487` | 3 | ok |
-| 14 | [VEXTADIM 240 EC](https://ephy.anses.fr/ppp/vextadim-240-ec) `fr:2200215` | 22 | ok |
-| 15 | [TROPOTONE](https://ephy.anses.fr/ppp/tropotone) `fr:5500179` | 3 | use Avoine*Désherbage (dose None None) is on the page but not in our data<br>use Blé*Désherbage (dose None None) is on the page but not in our data<br>use Légumineuses fourragères*Désherbage (dose None None) is on the page but not in our data<br>use Orge*Désherbage (dose None None) is on the page but not in our data<br>use Seigle*Désherbage (dose None None) is on the page but not in our data |
-| 16 | [ELEDURA](https://ephy.anses.fr/ppp/eledura) `fr:2250015` | 3 | ok |
-| 17 | [RAK 5+6](https://ephy.anses.fr/ppp/rak-5-6) `fr:2171126` | 1 | ok |
-| 18 | [NEMATHORIN 10 G](https://ephy.anses.fr/ppp/nemathorin-10-g) `fr:9600199` | 4 | ok |
-| 19 | [DEFI](https://ephy.anses.fr/ppp/defi) `fr:8700462` | 21 | ok |
-| 20 | [TELDOR](https://ephy.anses.fr/ppp/teldor) `fr:9800244` | 13 | use Porte graine*Trt Part.Aer.*Maladies diverses (dose None None) is on the page but not in our data |
+| 1 | [DESERVE](https://ephy.anses.fr/ppp/deserve) `fr:2210423` | 2 | ok |
+| 2 | [BOLT NEO](https://ephy.anses.fr/ppp/bolt-neo) `fr:2268880` | 26 | ok |
+| 3 | [BOGOTA PLUS](https://ephy.anses.fr/ppp/bogota-plus) `fr:2171141` | 5 | ok |
+| 4 | [PRESTOP](https://ephy.anses.fr/ppp/prestop) `fr:2120177` | 16 | use Traitements généraux*Trt Sol*Champignons (pythiacées) (1): unit ours 'G/L DE SUBSTRAT' site 'G/L SUBSTRAT' |
+| 5 | [YARIS](https://ephy.anses.fr/ppp/yaris) `fr:2160963` | 1 | ok |
+| 6 | [SUCCESS VD](https://ephy.anses.fr/ppp/success-vd) `fr:2190089` | 10 | ok |
+| 7 | [ISOMATE-OFM](https://ephy.anses.fr/ppp/isomate-ofm) `fr:2100241` | 3 | ok |
+| 8 | [NOLI](https://ephy.anses.fr/ppp/noli) `fr:2190673` | 7 | ok |
+| 9 | [DIGATOR](https://ephy.anses.fr/ppp/digator) `fr:2210520` | 1 | ok |
+| 10 | [VARIANO XPRO](https://ephy.anses.fr/ppp/variano-xpro) `fr:2150051` | 24 | ok |
+| 11 | [PROFI MESO 100 SC](https://ephy.anses.fr/ppp/profi-meso-100-sc) `fr:2211018` | 2 | ok |
+| 12 | [LUNA SENSATION](https://ephy.anses.fr/ppp/luna-sensation) `fr:2130152` | 43 | use Cresson alenois*Trt Part.Aer.*Maladies des taches brunes (dose 0.8 L/HA) is on the page but not in our data<br>use Haricots et Pois écossés frais*Trt Part.Aer.*Maladies des taches brunes (dose 0.8 L/HA) is on the page but not in our data<br>use Haricots et Pois écossés frais*Trt Part.Aer.*Pourriture grise et sclérotinioses (dose 0.8 L/HA) is on the page but not in our data<br>use Haricots et pois non écossés frais*Trt Part.Aer.*Maladies des taches brunes (dose 0.8 L/HA) is on the page but not in our data<br>use Haricots et pois non écossés frais*Trt Part.Aer.*Pourriture grise et sclérotinioses (dose 0.8 L/HA) is on the page but not in our data<br>use Laitue*Trt Part.Aer.*Maladies des taches brunes (dose 0.8 L/HA) is on the page but not in our data<br>use Laitue*Trt Part.Aer.*Pourriture grise et sclérotinioses (dose 0.8 L/HA) is on the page but not in our data<br>use Légumineuses potagères (sèches)*Trt Part.Aer.*Maladies des taches brunes (dose 0.8 L/HA) is on the page but not in our data<br>use Légumineuses potagères (sèches)*Trt Part.Aer.*Oïdium(s) (dose 0.8 L/HA) is on the page but not in our data<br>use Légumineuses potagères (sèches)*Trt Part.Aer.*Pourriture grise et sclérotinioses (dose 0.8 L/HA) is on the page but not in our data<br>use Pois*Trt Part.Aer.*Oïdium(s) (1) (dose 0.8 L/HA) is on the page but not in our data<br>use Porte graine - PPAMC, Florales et Potagères*Trt Part.Aer.*Maladies des taches foliaires (dose 0.8 L/HA) is on the page but not in our data<br>use Porte graine - PPAMC, Florales et Potagères*Trt Part.Aer.*Phoma (dose 0.8 L/HA) is on the page but not in our data<br>use Tabac*Trt Part.Aer.*Pourriture grise (dose 0.8 L/HA) is on the page but not in our data<br>use Tabac*Trt Part.Aer.*Sclérotiniose (dose 0.8 L/HA) is on the page but not in our data<br>use Vigne*Trt Part.Aer.*Black rot (dose 0.2 L/HA) is on the page but not in our data<br>use Vigne*Trt Part.Aer.*Oïdium(s) (dose 0.2 L/HA) is on the page but not in our data |
+| 13 | [NIXON](https://ephy.anses.fr/ppp/nixon) `fr:2230486` | 2 | ok |
+| 14 | [MISTER L E](https://ephy.anses.fr/ppp/mister-l-e) `fr:2220002` | 1 | ok |
+| 15 | [KEYNYL](https://ephy.anses.fr/ppp/keynyl) `fr:2210059` | 9 | ok |
+| 16 | [RAIDMOUSS](https://ephy.anses.fr/ppp/raidmouss) `fr:2140190` | 2 | ok |
+| 17 | [MAGNUM PRO](https://ephy.anses.fr/ppp/magnum-pro) `fr:2260294` | 2 | ok |
+| 18 | [PERTUS](https://ephy.anses.fr/ppp/pertus) `fr:2100214` | 8 | ok |
+| 19 | [NIMBUS CS](https://ephy.anses.fr/ppp/nimbus-cs) `fr:2100185` | 1 | ok |
+| 20 | [SCIMITAR PRO](https://ephy.anses.fr/ppp/scimitar-pro) `fr:2120071` | 13 | ok |
